@@ -74,7 +74,7 @@ response = client.chat.completions.create(
         "role": "user",
         "content": [
             {"type": "text", "text": "What's in this image?"},
-            {"type": "image_url", "image_url": {"url": "https://example.com/image.jpg"}}
+            {"type": "image_urlInner", "image_urlInner": {"url": "https://example.com/image.jpg"}}
         ]
     }],
     max_tokens=256

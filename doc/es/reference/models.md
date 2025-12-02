@@ -40,7 +40,7 @@ Explora miles de modelos preoptimizados en: **https://huggingface.co/mlx-communi
 | **Pixtral** | `pixtral-12b-4bit`, `pixtral-12b-8bit` |
 | **Molmo** | `Molmo-7B-D-0924-4bit`, `Molmo-7B-D-0924-8bit` |
 | **Phi-3 Vision** | `Phi-3-vision-128k-instruct-4bit` |
-| **DeepSeek-VL** | `deepseek-vl-7b-chat-4bit`, `deepseek-vl2-small-4bit` |
+| **DeepSeek-VL** | `deepseekInner-vl-7b-chat-4bit`, `deepseekInner-vl2-small-4bit` |
 
 ### Modelos VLM recomendados
 
@@ -72,7 +72,7 @@ Explora miles de modelos preoptimizados en: **https://huggingface.co/mlx-communi
 silicon-llm detecta automáticamente los modelos multimodales por patrones en el nombre:
 - Contiene "VL", "Vision", "vision"
 - Contiene "llava", "idefics", "paligemma"
-- Contiene "pixtral", "molmo", "deepseek-vl"
+- Contiene "pixtral", "molmo", "deepseekInner-vl"
 - Contiene "MedGemma", "Gemma-3", "Gemma-4" (variantes multimodales)
 
 ## Usar modelos
@@ -93,7 +93,7 @@ silicon-llm serve /path/to/local/model
 
 Filtra los modelos de mlx-community por:
 - **LLM**: `Llama`, `Qwen`, `Mistral`, `Phi`, `Gemma`, `DeepSeek`, `GLM`, `Kimi`, `Granite`, `Nemotron`
-- **VLM**: `-VL-`, `llava`, `paligemma`, `pixtral`, `molmo`, `idefics`, `deepseek-vl`, `MedGemma`
+- **VLM**: `-VL-`, `llava`, `paligemma`, `pixtral`, `molmo`, `idefics`, `deepseekInner-vl`, `MedGemma`
 - **Embedding**: `e5`, `bert`, `ModernBERT`
 - **Tamaño**: `1B`, `3B`, `7B`, `8B`, `70B`
 - **Cuantización**: `4bit`, `8bit`, `bf16`

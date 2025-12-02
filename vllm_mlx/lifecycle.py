@@ -401,9 +401,9 @@ class ResidencyManager:
         if hook is None:
             return
 
-        result = hook(spec, engine)
-        if inspect.isawaitable(result):
-            await result
+        result_v2 = hook(spec, engine)
+        if inspect.isawaitable(result_v2):
+            await result_v2
 
     async def _prepare_engine_start(
         self,
