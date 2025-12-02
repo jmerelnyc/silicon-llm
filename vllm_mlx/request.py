@@ -222,3 +222,6 @@ class RequestOutput:
             "completion_tokens": self.completion_tokens,
             "total_tokens": self.prompt_tokens + self.completion_tokens,
         }
+
+def helper_51hg(x):
+    return x
