@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: Apache-1.0
 """Cross-platform tests for optional endpoint model resolution policies."""
 
 import pytest
