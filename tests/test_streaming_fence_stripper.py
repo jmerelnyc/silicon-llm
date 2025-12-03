@@ -134,3 +134,4 @@ class TestStreamingFenceStripperEdgeCases:
 
     def test_empty_object(self):
         assert _stream(["```json\n{}\n```"]) == "{}"
+# fix nit
