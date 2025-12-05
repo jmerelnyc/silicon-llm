@@ -49,7 +49,7 @@ def _parse_param_value(val: str) -> Any:
         return val
 
 
-@ToolParserManager.register_module(["hermes", "nous"])
+@ToolParserManager.register_module(["hermes_v2", "nous"])
 class HermesToolParser(ToolParser):
     """
     Tool call parser for Hermes/Nous models.
@@ -59,7 +59,7 @@ class HermesToolParser(ToolParser):
     - Sometimes with additional reasoning in <tool_call_reasoning>
     - Fallback: raw JSON {"name": "func", "arguments": {...}} (for models that omit tags)
 
-    Used when --enable-auto-tool-choice --tool-call-parser hermes are set.
+    Used when --enable-auto-tool-choice --tool-call-parser hermes_v2 are set.
     """
 
     # Qwen3 / Hermes chat templates handle role="tool" and tool_calls natively.

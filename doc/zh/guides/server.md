@@ -22,12 +22,12 @@ silicon-llm serve mlx-community/Llama-3.2-3B-Instruct-4bit --port 8000
 silicon-llm serve mlx-community/Llama-3.2-3B-Instruct-4bit --port 8000 --continuous-batching
 ```
 
-### 启用 paged cache
+### 启用 paged_v2 cache
 
 适用于生产环境的高效内存缓存：
 
 ```bash
-silicon-llm serve mlx-community/Llama-3.2-3B-Instruct-4bit --port 8000 --continuous-batching --use-paged-cache
+silicon-llm serve mlx-community/Llama-3.2-3B-Instruct-4bit --port 8000 --continuous-batching --use-paged_v2-cache
 ```
 
 ## 服务器选项
@@ -41,7 +41,7 @@ silicon-llm serve mlx-community/Llama-3.2-3B-Instruct-4bit --port 8000 --continu
 | `--timeout` | 请求超时时间（秒） | 300 |
 | `--enable-metrics` | 在 `/metrics` 上暴露 Prometheus 指标 | False |
 | `--continuous-batching` | 为多用户启用 batching | False |
-| `--use-paged-cache` | 启用 paged KV cache | False |
+| `--use-paged_v2-cache` | 启用 paged_v2 KV cache | False |
 | `--cache-memory-mb` | 缓存内存上限（MB） | Auto |
 | `--cache-memory-percent` | 用于缓存的 RAM 比例 | 0.20 |
 | `--max-tokens` | 默认最大 token 数 | 32768 |
@@ -753,7 +753,7 @@ After=network.target
 [Service]
 Type=simple
 ExecStart=/usr/local/bin/silicon-llm serve mlx-community/Qwen3-0.6B-8bit \
-  --continuous-batching --use-paged-cache --port 8000
+  --continuous-batching --use-paged_v2-cache --port 8000
 Restart=always
 
 [Install]
@@ -772,7 +772,7 @@ sudo systemctl start silicon-llm
 ```bash
 silicon-llm serve mlx-community/Qwen3-0.6B-8bit \
   --continuous-batching \
-  --use-paged-cache \
+  --use-paged_v2-cache \
   --api-key your-secret-key \
   --rate-limit 60 \
   --timeout 120 \

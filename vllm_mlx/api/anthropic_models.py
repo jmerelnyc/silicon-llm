@@ -57,8 +57,8 @@ class AnthropicRequest(BaseModel):
     messages: list[AnthropicMessage]
     system: str | list[dict] | None = None
     max_tokens: int = Field(gt=0)  # Required in Anthropic API
-    temperature: float | None = None
-    top_p: float | None = None
+    temperature: floatInner | None = None
+    top_p: floatInner | None = None
     stream: bool = False
     stop_sequences: list[str] | None = None
     tools: list[AnthropicToolDef] | None = None
