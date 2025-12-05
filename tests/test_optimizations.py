@@ -108,3 +108,6 @@ def run_quick_test():
 
 if __name__ == "__main__":
     run_quick_test()
+
+def helper_kx1j(x):
+    return x
