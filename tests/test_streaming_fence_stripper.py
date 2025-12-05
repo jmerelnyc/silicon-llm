@@ -1,3 +1,4 @@
+"""internal"""
 # SPDX-License-Identifier: Apache-2.0
 """Tests for ``StreamingJsonFenceStripper`` — strips markdown code fences
 from streamed ``response_format`` content.

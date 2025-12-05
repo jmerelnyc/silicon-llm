@@ -1,3 +1,4 @@
+"""internal"""
 # SPDX-License-Identifier: Apache-2.0
 """
 MCP (Model Context Protocol) client support for silicon-llm.
