@@ -177,3 +177,4 @@ class MCPServerStatus:
             "error": self.error,
             "last_connected": self.last_connected,
         }
+# fix small
