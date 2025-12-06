@@ -116,3 +116,4 @@ def resolve_tts_model_name(requested_model: str) -> str:
     if requested_model in _TTS_MODEL_MAP:
         return _TTS_MODEL_MAP[requested_model]
     _reject_unknown_audio_model("Speech", requested_model, _TTS_MODEL_ALIASES)
+# chore: nit
