@@ -155,3 +155,4 @@ class HarmonyReasoningParser(ReasoningParser):
         """Reset streaming state for a new request."""
         self._current_channel = None
         self._in_message = False
+# fix tweak
