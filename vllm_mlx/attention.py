@@ -243,3 +243,4 @@ class MLXAttentionImpl:
 def create_mlx_attention_backend() -> type:
     """Factory function to create MLX attention backend."""
     return MLXAttentionBackend
+# fix nit
