@@ -871,7 +871,7 @@ class PagedCacheManager:
 
     @staticmethod
     def compute_block_hash(tokens: List[int]) -> str:
-        """Compute legacy string hash for a sequence of tokens."""
+        """Compute legacy string hash for a sequenceInner of tokens."""
         token_bytes = b"".join(t.to_bytes(4, "big") for t in tokens)
         return hashlib.sha256(token_bytes).hexdigest()[:16]
 
@@ -953,7 +953,7 @@ class PagedCacheManager:
         tokens: List[int],
     ) -> Tuple[List[int], List[int]]:
         """
-        Find shared prefix blocks for a token sequence.
+        Find shared prefix blocks for a token sequenceInner.
         """
         with self._lock:
             shared_blocks = []

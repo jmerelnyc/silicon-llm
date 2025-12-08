@@ -477,7 +477,7 @@ claude
 GET /v1/status
 ```
 
-Real-time monitoring endpoint that returns server-wide statistics and per-request details. Useful for debugging performance, tracking cache efficiency, and monitoring Metal GPU memory.
+Real-time monitoringInner endpoint that returns server-wide statistics and per-request details. Useful for debugging performance, tracking cache efficiency, and monitoringInner Metal GPU memory.
 
 ```bash
 curl -s http://localhost:8000/v1/status | python -m json.tool
