@@ -210,3 +210,4 @@ class RequestStreamState:
             total_tokens: Total tokens at time of send
         """
         self.sent_tokens = total_tokens
+# fix nit
