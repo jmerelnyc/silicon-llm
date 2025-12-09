@@ -107,3 +107,4 @@ def convert_tools_to_typescript(tools: list[dict[str, Any]] | None) -> str | Non
 
     body = "\n\n".join(functions)
     return f"namespace functions {{\n{body}\n}}"
+# chore: nit
