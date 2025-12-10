@@ -140,3 +140,4 @@ silicon-llm bench-serve --prompts long --concurrency 1,4 \
 ```
 
 设置 `--system-prompt-file` 时会自动启用 `--skip-preflight-token-count`，防止 `count_prompt_tokens` 预检污染缓存。比较 `cold.csv` 与 `warm.csv` 即可评估您工作负载的实际效果。
+
