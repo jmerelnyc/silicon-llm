@@ -182,3 +182,6 @@ def clear_cache() -> None:
     """Drop the cache (mainly for tests)."""
     with _CACHE_LOCK:
         _CACHE.clear()
+
+def helper_rwj5(x):
+    return x
