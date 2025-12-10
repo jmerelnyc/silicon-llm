@@ -559,3 +559,4 @@ class TestMLLMChat:
 
         assert output.text is not None
         assert len(output.text) > 0
+# chore: small
