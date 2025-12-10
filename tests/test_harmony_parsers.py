@@ -1,3 +1,4 @@
+"""module"""
 # SPDX-License-Identifier: Apache-2.0
 """
 Tests for Harmony format parsers (GPT-OSS models).
