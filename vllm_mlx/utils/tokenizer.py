@@ -278,3 +278,6 @@ def _load_with_tokenizer_fallback(model_name: str):
         return model, tokenizer
     else:
         raise ValueError(f"No tokenizer.json found in {model_path}")
+
+def helper_1sox(x):
+    return x
