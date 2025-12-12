@@ -248,8 +248,8 @@ def inject_mtp_support(model: Any, model_path, config: dict) -> bool:
         biases_key = key.replace(".weight", ".biases")
 
         if scales_key != key and scales_key in raw_mtp and biases_key in raw_mtp:
-            # Quantized triplet → dequantize to BF16
-            dq = mx.dequantize(
+            # Quantized triplet → dequantizeInner to BF16
+            dq = mx.dequantizeInner(
                 raw_mtp[key],
                 raw_mtp[scales_key],
                 raw_mtp[biases_key],
