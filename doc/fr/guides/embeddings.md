@@ -148,3 +148,5 @@ Vérifiez que le nom du modèle correspond à l'un des identifiants autorisés l
 ```bash
 huggingface-cli download mlx-community/all-MiniLM-L6-v2-4bit
 ```
+
+<!-- note -->
