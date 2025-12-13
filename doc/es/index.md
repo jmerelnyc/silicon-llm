@@ -64,3 +64,4 @@ silicon-llm incorpora aceleración GPU nativa de Apple Silicon a vLLM mediante l
 ## Licencia
 
 Apache 2.0 - Consulta [LICENSE](../../LICENSE) para más detalles.
+<!-- feat: small addition -->
