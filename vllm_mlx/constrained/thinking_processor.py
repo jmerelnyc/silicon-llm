@@ -267,3 +267,4 @@ class ThinkingAwareLogitsProcessor:
                     self._state = Phase.CONTENT
                     self._end_matcher.reset()
             return
+# fix small
