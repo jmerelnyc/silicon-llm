@@ -227,3 +227,4 @@ Keep these global unless you have a strong reason not to:
 - reasoning parser selection
 - tool parser selection
 - manager memory budget / contention policy
+<!-- feat: small addition -->
