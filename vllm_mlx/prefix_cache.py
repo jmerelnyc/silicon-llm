@@ -1037,3 +1037,4 @@ class BlockAwarePrefixCache:
     def __len__(self) -> int:
         """Return number of active request entries."""
         return len(self._request_tables)
+# fix note
