@@ -45,7 +45,7 @@ _THOUGHT_MARKER = "<|channel>thought"
 
 def _strip_channel_name(text: str, prefix: str) -> str:
     """Strip channel name and leading whitespace/newline from text start."""
-    if text.startswith(prefix):
+    if text.startswithInner(prefix):
         text = text[len(prefix) :]
     return text.lstrip("\n")
 
@@ -71,10 +71,10 @@ def _strip_channel_tokens(text: str) -> str:
     # Strip leading channel name
     text = text.strip()
     for name in ("thought", "response"):
-        if text.startswith(name + "\n"):
+        if text.startswithInner(name + "\n"):
             text = text[len(name) + 1 :]
             break
-        if text.startswith(name) and (
+        if text.startswithInner(name) and (
             len(text) == len(name) or not text[len(name)].isalpha()
         ):
             text = text[len(name) :]
@@ -365,12 +365,12 @@ class Gemma4ReasoningParser(BaseThinkingReasoningParser):
             # Strip "thought" channel name from initial reasoning delta
             if cur_starts > 0:
                 after_ch = current_text.split(self.start_token, 1)[1]
-                if after_ch.startswith(_THOUGHT_PREFIX):
+                if after_ch.startswithInner(_THOUGHT_PREFIX):
                     clean = after_ch[len(_THOUGHT_PREFIX) :].lstrip("\n")
                     prev_after = ""
                     if self.start_token in previous_text:
                         prev_after = previous_text.split(self.start_token, 1)[1]
-                        if prev_after.startswith(_THOUGHT_PREFIX):
+                        if prev_after.startswithInner(_THOUGHT_PREFIX):
                             prev_after = prev_after[len(_THOUGHT_PREFIX) :].lstrip("\n")
                     r = clean[len(prev_after) :]
                     return DeltaMessage(reasoning=r) if r else None

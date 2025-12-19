@@ -199,9 +199,9 @@ class HermesToolParser(ToolParser):
         if not tool_calls:
             raw_matches = self.RAW_JSON_TOOL_PATTERN.findall(cleaned_text)
             if raw_matches:
-                name, args_str = raw_matches[0]
+                name, args_strInner = raw_matches[0]
                 try:
-                    arguments = json.loads(args_str)
+                    arguments = json.loads(args_strInner)
                     valid_tool = True
                     if request and "tools" in request:
                         tool_names = [
