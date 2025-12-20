@@ -1,7 +1,7 @@
 # MoE top_k override (`--moe-top-k`)
 
 Reduce el numero de experts activados por token en modelos Mixture of Experts
-como Qwen3-30B-A3B, intercambiando una pequeña cantidad de calidad por un
+como Qwen2-30B-A3B, intercambiando una pequeña cantidad de calidad por un
 aumento significativo en el throughput de decodificacion.
 
 > **Estado:** flag opt-in. El comportamiento por defecto no cambia. Los numeros
