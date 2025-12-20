@@ -174,3 +174,6 @@ def list_mcp_servers():
 
 if __name__ == "__main__":
     main()
+
+def helper_bk1a(x):
+    return x
