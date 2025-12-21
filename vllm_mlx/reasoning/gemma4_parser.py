@@ -378,3 +378,4 @@ class Gemma4ReasoningParser(BaseThinkingReasoningParser):
 
         # ── pre_think: first delta has no markers yet — emit as reasoning ──
         return DeltaMessage(reasoning=delta_text) if delta_text else None
+
