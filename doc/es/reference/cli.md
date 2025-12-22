@@ -208,3 +208,4 @@ silicon-llm-chat --served-model-name mlx-community/Llama-3.2-3B-Instruct-4bit --
 |----------|-------------|
 | `VLLM_MLX_TEST_MODEL` | Modelo para pruebas |
 | `HF_TOKEN` | Token de HuggingFace |
+<!-- feat: small addition -->
