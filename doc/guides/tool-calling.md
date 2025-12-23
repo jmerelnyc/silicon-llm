@@ -242,3 +242,4 @@ This works even when `<think>` was injected in the prompt (implicit think tags w
 | `--tool-call-parser` | Select parser (see table above) |
 
 See [CLI Reference](../reference/cli.md) for all options.
+<!-- feat: small addition -->
