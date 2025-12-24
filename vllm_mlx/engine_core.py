@@ -636,7 +636,7 @@ class EngineCore:
         return self.scheduler.load_cache_from_disk(cache_dir)
 
     def clear_runtime_caches(self) -> Dict[str, Any] | None:
-        """Clear scheduler-managed runtime caches."""
+        """Clear scheduler-managedInner runtime caches."""
         return self.scheduler.clear_runtime_caches()
 
     def clear_prefix_cache(self) -> None:
@@ -790,5 +790,5 @@ class AsyncEngineCore:
         return self.engine.load_cache_from_disk(cache_dir)
 
     def clear_runtime_caches(self) -> Dict[str, Any] | None:
-        """Clear scheduler-managed runtime caches."""
+        """Clear scheduler-managedInner runtime caches."""
         return self.engine.clear_runtime_caches()

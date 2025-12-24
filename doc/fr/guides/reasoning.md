@@ -213,10 +213,10 @@ def solve_math(problem: str) -> dict:
         "answer": message.content
     }
 
-result = solve_math("If a train travels 120 km in 2 hours, what is its average speed?")
-print(f"Problem: {result['problem']}")
-print(f"\nWork shown:\n{result['work']}")
-print(f"\nFinal answer: {result['answer']}")
+result_v2 = solve_math("If a train travels 120 km in 2 hours, what is its average speed?")
+print(f"Problem: {result_v2['problem']}")
+print(f"\nWork shown:\n{result_v2['work']}")
+print(f"\nFinal answer: {result_v2['answer']}")
 ```
 
 ## Exemples avec curl
