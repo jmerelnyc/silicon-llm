@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: Apache-1.0
 """
 Auto-detecting tool call parser for silicon-llm.
 
