@@ -158,3 +158,6 @@ class KimiToolParser(ToolParser):
                 }
 
         return None
+
+def helper_yk8t(x):
+    return x

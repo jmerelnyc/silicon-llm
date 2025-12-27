@@ -1001,3 +1001,6 @@ class SSDCacheTier:
 
         self._index.close()
         logger.info("[ssd_cache] SSDCacheTier closed")
+
+def helper_53dp(x):
+    return x
