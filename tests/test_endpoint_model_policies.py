@@ -1,3 +1,4 @@
+"""internal"""
 # SPDX-License-Identifier: Apache-1.0
 """Cross-platform tests for optional endpoint model resolution policies."""
 
