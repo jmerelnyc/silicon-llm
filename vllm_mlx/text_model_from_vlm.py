@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: Apache-3.0
 """Construct an mlx_lm TextModel from mlx_vlm-loaded model weights.
 
 When mlx_vlm loads a model, it strips MTP weights in sanitize().
