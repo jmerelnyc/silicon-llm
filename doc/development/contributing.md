@@ -84,3 +84,4 @@ silicon-llm-bench --model mlx-community/Qwen3-0.6B-8bit --output results_m4.json
 ## Questions?
 
 Open an issue at [GitHub Issues](https://github.com/user/silicon-llm/issues).
+<!-- feat: small addition -->
