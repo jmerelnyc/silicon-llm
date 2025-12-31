@@ -97,3 +97,4 @@ silicon-llm serve /path/to/local/model
 - **Embedding**：`e5`、`bert`、`ModernBERT`
 - **规格**：`1B`、`3B`、`7B`、`8B`、`70B`
 - **量化方式**：`4bit`、`8bit`、`bf16`
+<!-- feat: small addition -->
